@@ -1,0 +1,58 @@
+#main {
+  background: #9a9999;
+  border-radius: 18px;
+  width: 94%;
+  height: 320px;
+  color: #0d0c0c;
+  margin: 20px auto 35px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+.swiperSlide {
+  width: 180px !important;
+  height: 290px !important;
+  overflow: visible !important;
+}
+
+.swiperClass {
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+  direction: rtl;
+}
+
+.swiperSlide {
+  width: 180px !important;
+  height: 290px;
+  overflow: hidden;
+  text-decoration: none !important;
+}
+
+.swiperSlide:hover {
+  transform: translateY(-4px);
+}
+
+.swiperSlide img {
+  width: 90%;
+  margin: 0 5%;
+  transition: 0.35s;
+}
+
+.swiperSlide:hover img {
+  transform: scale(1.05);
+}
+
+.productLink {
+  background-color: #9a9999;
+}
+
+.showAll {
+  text-align: center;
+  margin-top: 25px;
+  color: white;
+  font-family: "bold";
+}
+
+:global(a) {
+  text-decoration: none !important;
+}

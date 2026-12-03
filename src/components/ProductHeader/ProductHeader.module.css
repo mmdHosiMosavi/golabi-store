@@ -1,0 +1,21 @@
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 15px;
+}
+:global(a) {
+  text-decoration: none;
+  color: #000;
+}
+.backLogo {
+  width: 25px;
+}
+.productText {
+  display: inline;
+  font-size: medium;
+  text-align: center;
+}
+.mainLogo {
+  width: 50px;
+}

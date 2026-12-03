@@ -1,0 +1,29 @@
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1px;
+  color: #63616a;
+  text-decoration: none;
+}
+
+.img {
+  width: 55px;
+}
+
+.h2 {
+  margin: 0;
+  font-size: medium;
+  transition: 0.3s;
+  font-family: Bold;
+}
+.h2:hover {
+  color: #211f25;
+  transition: 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 5px;
+}

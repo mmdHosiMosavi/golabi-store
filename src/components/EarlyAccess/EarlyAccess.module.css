@@ -1,0 +1,190 @@
+#slider {
+  margin: 25px 20px;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  transition: 0.5s;
+  grid-area: slider;
+}
+#items {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  justify-items: center;
+  align-items: center;
+  padding: 15px;
+  width: 100%;
+}
+#items div {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+#items div:hover {
+  transform: scale(1.3);
+
+  background-color: #f7efef;
+  transition: 0.3s;
+}
+.listText {
+  margin-top: 15%;
+}
+
+#items img {
+  width: 80%;
+  margin: 5%;
+}
+#items a {
+  text-decoration: none;
+  text-align: center;
+  color: #63616a;
+  font-size: small;
+}
+#slider:hover {
+  transform: scale(1.005);
+}
+.first-slider {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+#listDesc {
+  margin: 3%;
+  font-size: medium;
+}
+
+.listText {
+  margin-top: 15%;
+}
+
+#items div:hover {
+  transform: scale(1.3);
+
+  background-color: #f7efef;
+  transition: 0.3s;
+}
+#items img {
+  width: 80%;
+  margin: 5%;
+}
+#items a {
+  text-decoration: none;
+  text-align: center;
+  color: #63616a;
+  font-size: small;
+}
+.first-slider {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+@media (max-width: 370px) {
+  #items div {
+    width: 35px;
+    height: 35px;
+  }
+}
+@media (min-width: 1000px) {
+  :global(body) {
+    padding-bottom: 100px;
+  }
+  #acer {
+    grid-area: acer;
+  }
+  #hp {
+    grid-area: hp;
+  }
+  #lenovo {
+    grid-area: lenovo;
+  }
+
+  #asus {
+    grid-area: asus;
+  }
+  #surface {
+    grid-area: surface;
+  }
+  #apple {
+    grid-area: apple;
+  }
+}
+@media (min-width: 1000px) and (max-width: 1400px) {
+  #lists {
+    grid-area: list;
+    height: 100%;
+  }
+
+  #first {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    grid-template-areas: "list slider";
+    margin-bottom: 5%;
+  }
+  #listDesc {
+    margin-right: 7%;
+  }
+  .listText {
+    margin-top: 10px;
+  }
+  #items {
+    height: 100%;
+    display: grid;
+    grid-template-areas:
+      "apple surface"
+      "lenovo asus"
+      "acer hp";
+    gap: 10% 40%;
+    margin-right: 10%;
+    align-content: start;
+  }
+  #items div {
+    width: 50px;
+    height: 50px;
+  }
+}
+@media (min-width: 1401px) {
+  #lists {
+    grid-area: list;
+    height: 100%;
+  }
+  .listText {
+    margin-top: 10px;
+  }
+  #first {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    grid-template-areas: "list slider";
+    margin-bottom: 5%;
+  }
+  #listDesc {
+    margin-right: 7%;
+  }
+  #items {
+    height: 100%;
+    display: grid;
+    grid-template-areas:
+      "apple surface"
+      "lenovo asus"
+      "acer hp";
+    gap: 17% 40%;
+    margin-right: 10%;
+    align-content: start;
+  }
+  #items div {
+    width: 70px;
+    height: 70px;
+  }
+  .desktopCollapse {
+    display: block !important;
+    height: auto !important;
+    visibility: visible !important;
+  }
+  .main {
+    height: auto;
+  }
+}
